@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.calculator-container {
+  width: 100%;
+  max-width: 380px;
+}
+
+/* Dark Theme */
+.calculator-container.dark {
+  background: #000;
+}
+
+.calculator-container.dark .calculator {
+  background: #000;
+}
+
+.calculator-container.dark .header {
+  color: #fff;
+}
+
+.calculator-container.dark .roll {
+  color: #999;
+}
+
+.calculator-container.dark .display {
+  background: #000;
+  color: #fff;
+}
+
+.calculator-container.dark .btn-num {
+  background: #333;
+  color: #fff;
+}
+
+.calculator-container.dark .btn-func,
+.calculator-container.dark .btn-clear {
+  background: #a5a5a5;
+  color: #000;
+}
+
+.calculator-container.dark .btn-op,
+.calculator-container.dark .btn-equals {
+  background: #ff9f0a;
+  color: #fff;
+}
+
+.calculator-container.dark .btn-sci {
+  background: #505050;
+  color: #fff;
+}
+
+.calculator-container.dark .mode-btn,
+.calculator-container.dark .theme-btn {
+  background: #1c1c1e;
+  color: #fff;
+}
+
+/* Light Theme */
+.calculator-container.light {
+  background: #f2f2f7;
+}
+
+.calculator-container.light .calculator {
+  background: #f2f2f7;
+}
+
+.calculator-container.light .header {
+  color: #000;
+}
+
+.calculator-container.light .roll {
+  color: #666;
+}
+
+.calculator-container.light .display {
+  background: #f2f2f7;
+  color: #000;
+}
+
+.calculator-container.light .btn-num {
+  background: #fff;
+  color: #000;
+}
+
+.calculator-container.light .btn-func,
+.calculator-container.light .btn-clear {
+  background: #d4d4d6;
+  color: #000;
+}
+
+.calculator-container.light .btn-op,
+.calculator-container.light .btn-equals {
+  background: #ff9f0a;
+  color: #fff;
+}
+
+.calculator-container.light .btn-sci {
+  background: #e5e5ea;
+  color: #000;
+}
+
+.calculator-container.light .mode-btn,
+.calculator-container.light .theme-btn {
+  background: #fff;
+  color: #000;
+}
+
+.calculator {
+  border-radius: 30px;
+  padding: 20px;
+  transition: all 0.3s;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 0 5px;
+}
+
+.student-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.name {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.roll {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+}
+
+.mode-btn,
+.theme-btn {
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.theme-btn {
+  font-size: 18px;
+  padding: 6px 10px;
+}
+
+.mode-btn:active,
+.theme-btn:active {
+  transform: scale(0.95);
+}
+
+.display {
+  font-size: 64px;
+  font-weight: 300;
+  padding: 20px;
+  text-align: right;
+  min-height: 100px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  margin-bottom: 10px;
+}
+
+.scientific-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.btn-sci {
+  padding: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-sci:active {
+  transform: scale(0.95);
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 24px;
+  font-size: 32px;
+  font-weight: 400;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button:active {
+  opacity: 0.6;
+  transform: scale(0.95);
+}
+
+.btn-zero {
+  grid-column: span 2;
+  border-radius: 50px;
+  text-align: left;
+  padding-left: 32px;
+}
+
+.btn-clear,
+.btn-func {
+  font-size: 28px;
+}
+
+.btn-op,
+.btn-equals {
+  font-size: 36px;
+  font-weight: 300;
+}
